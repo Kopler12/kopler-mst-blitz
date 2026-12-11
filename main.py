@@ -25,6 +25,7 @@ Speed notes (measured, see README):
     parsing the body at all.
 """
 
+# I went with Kruskal over Prim because edge ordering dominates the runtime here, and sorting bare integers lets the interpreter do that heavy lifting in C instead of me walking adjacency lists in Python.
 from os import listdir
 
 
